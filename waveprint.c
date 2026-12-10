@@ -1,0 +1,45 @@
+#include<stdio.h>
+int main(){
+	int i,j,m,n;
+	
+	printf("\t\tFirst Box \n");
+	printf("Enter the matrix row number: ");
+	scanf("%d",&m);
+	
+	printf("Enter the matrix  column number: ");
+	scanf("%d",&n);
+	
+	int arr[m][n];
+	
+	for(i=0; i<m; i++){
+		for(j=0; j<n; j++){
+			printf("Enter %d value :", j+1);
+			scanf("%d",&arr[i][j]);
+		}
+		printf("\n");
+	}
+		
+	for(i = 0; i <m; i++){
+    	for(j = 0; j <n; j++){
+        	printf("%d ", arr[i][j]);
+    	}
+		printf("\n");
+	}
+		
+	printf("\n wave printing \n");	
+	for(i = 0; i<m; i++){
+		if(i%2==0){
+			for(j=0; j<n; j++){
+        		printf("%d ", arr[i][j]);
+    		}
+		}
+	else{
+		for(j=n-1; j>=0; j--){
+        	printf("%d ", arr[i][j]);
+	
+		}
+	}
+	printf("\n");
+	}
+	return 0;
+}
